@@ -4,6 +4,18 @@
 
 <h1 align="center">太极团子 · Codex 宠物</h1>
 <p align="center"><strong>一只打太极的青玉团子，装进 Codex，陪你写完每一段代码。</strong></p>
+
+<p align="center">
+  <a href="https://github.com/zgc37359-lang/taiji-tuanzi/releases/download/v1.0.0/taiji-tuanzi-v1.0.0.zip">
+    <img alt="下载桌宠 v1.0.0" height="54" src="https://img.shields.io/badge/-%E2%AC%87%20%E4%B8%8B%E8%BD%BD%E6%A1%8C%E5%AE%A0%20v1.0.0-E5AD3C?style=for-the-badge">
+  </a>
+  <a href="#-动作图鉴">
+    <img alt="先看九种动作" height="54" src="https://img.shields.io/badge/-%E5%85%88%E7%9C%8B%20%C2%B7%209%20%E7%A7%8D%E5%8A%A8%E4%BD%9C-4B7662?style=for-the-badge">
+  </a>
+</p>
+
+<p align="center"><sub>解压后把 <code>pet.json</code> 与 <code>spritesheet.webp</code> 放进 <code>~/.codex/pets/taiji-tuanzi/</code>，重启 Codex → <b>设置 → Pets</b>　·　macOS / Linux / Windows　·　无需任何依赖</sub></p>
+
 <p align="center">
   <a href="pet.json"><img alt="Codex 宠物包 v2" src="https://img.shields.io/badge/Codex_Pet-v2-23594D?style=for-the-badge"></a>
   <a href="spritesheet.webp"><img alt="1536 × 2288 图集，73 帧" src="https://img.shields.io/badge/Atlas-1536%C3%972288_%C2%B7_73_frames-E5AD3C?style=for-the-badge"></a>
