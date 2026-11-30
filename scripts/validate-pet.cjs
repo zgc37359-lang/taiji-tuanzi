@@ -6,7 +6,13 @@ const fs = require("node:fs");
 const path = require("node:path");
 
 const ROOT = path.resolve(__dirname, "..");
-const PACKAGES = ["", path.join("editions", "classic"), path.join("editions", "v1")];
+const PACKAGES = [
+  "",
+  path.join("editions", "classic"),
+  path.join("editions", "v1"),
+  path.join("editions", "lion"),
+  path.join("editions", "wukong"),
+];
 
 const COLUMNS = 8;
 // Codex 的两套精灵图契约：v1 为 8×9，v2 为 8×11 并带 16 向视线。
