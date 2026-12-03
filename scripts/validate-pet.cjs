@@ -12,6 +12,8 @@ const PACKAGES = [
   path.join("editions", "v1"),
   path.join("editions", "lion"),
   path.join("editions", "wukong"),
+  path.join("editions", "buu"),
+  path.join("editions", "thanos"),
 ];
 
 const COLUMNS = 8;

@@ -30,6 +30,8 @@ fi
 if [ "${TAIJI_TUANZI_THEMES:-0}" = "1" ]; then
   install_pack "taiji-tuanzi-lion" "editions/lion"
   install_pack "taiji-tuanzi-wukong" "editions/wukong"
+  install_pack "taiji-tuanzi-buu" "editions/buu"
+  install_pack "taiji-tuanzi-thanos" "editions/thanos"
 fi
 
 printf '\n安装完成。重启 Codex，打开 设置 → Pets，刷新后选择「太极团子」。\n'

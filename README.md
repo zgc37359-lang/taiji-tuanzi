@@ -6,15 +6,15 @@
 <p align="center"><strong>你写代码，团子在桌面陪练。等你确认时收招，忙起来就推掌。</strong></p>
 
 <p align="center">
-  <a href="https://github.com/zgc37359-lang/taiji-tuanzi/releases/download/v1.2.0/taiji-tuanzi-v1.2.0.zip">
-    <img alt="下载桌宠 v1.2.0" height="54" src="https://img.shields.io/badge/-%E2%AC%87%20%E4%B8%8B%E8%BD%BD%E6%A1%8C%E5%AE%A0%20v1.2.0-E5AD3C?style=for-the-badge">
+  <a href="https://github.com/zgc37359-lang/taiji-tuanzi/releases/download/v1.3.0/taiji-tuanzi-v1.3.0.zip">
+    <img alt="下载桌宠 v1.3.0" height="54" src="https://img.shields.io/badge/-%E2%AC%87%20%E4%B8%8B%E8%BD%BD%E6%A1%8C%E5%AE%A0%20v1.3.0-E5AD3C?style=for-the-badge">
   </a>
   <a href="#-动作图鉴">
     <img alt="先看九种动作" height="54" src="https://img.shields.io/badge/-%E5%85%88%E7%9C%8B%20%C2%B7%209%20%E7%A7%8D%E5%8A%A8%E4%BD%9C-4B7662?style=for-the-badge">
   </a>
 </p>
 
-<p align="center"><sub><b>English</b> · A taiji-practicing pet for Codex: palm strike while it works, wave when it needs you. <a href="https://github.com/zgc37359-lang/taiji-tuanzi/releases/download/v1.2.0/taiji-tuanzi-v1.2.0.zip">Download v1.2.0</a> · <a href="#-动作图鉴">See the moves</a></sub></p>
+<p align="center"><sub><b>English</b> · A taiji-practicing pet for Codex: palm strike while it works, wave when it needs you. <a href="https://github.com/zgc37359-lang/taiji-tuanzi/releases/download/v1.3.0/taiji-tuanzi-v1.3.0.zip">Download v1.3.0</a> · <a href="#-动作图鉴">See the moves</a></sub></p>
 
 太极团子是一套可直接安装的 **Codex 原生 v2 宠物资源包**：两个文件放进 `~/.codex/pets/`，重启 Codex 就能在「设置 → Pets」里选到它。仓库不包含任何监听程序或网页，只有宠物本身。
 
@@ -54,7 +54,7 @@
 
 ## 🎭 主题包
 
-同一个团子，两套新造型。规格与默认版完全一致（v2 / 1536×2288），可以同时装，在 **设置 → Pets** 里自由切换。
+同一个团子，四套新造型。规格与默认版完全一致（v2 / 1536×2288），可以同时装，在 **设置 → Pets** 里自由切换。
 
 **醒狮团子** `taiji-tuanzi-lion` · 红金狮帽与短斗篷
 
@@ -68,11 +68,23 @@
 | :---: | :---: | :---: |
 | <img src="previews/wukong/waving.gif" width="150" alt="孙悟空团子抱拳"> | <img src="previews/wukong/waiting.gif" width="150" alt="孙悟空团子等你确认"> | <img src="previews/wukong/running.gif" width="150" alt="孙悟空团子推掌"> |
 
+**胖布欧团子** `taiji-tuanzi-buu` · 粉绒圆肚、弯触角与紫披风
+
+| 抱拳招呼 | 等你确认 | 推掌 |
+| :---: | :---: | :---: |
+| <img src="previews/buu/waving.gif" width="150" alt="胖布欧团子抱拳"> | <img src="previews/buu/waiting.gif" width="150" alt="胖布欧团子等你确认"> | <img src="previews/buu/running.gif" width="150" alt="胖布欧团子推掌"> |
+
+**灭霸团子** `taiji-tuanzi-thanos` · 金盔金蓝甲与六宝石手套
+
+| 抱拳招呼 | 等你确认 | 推掌 |
+| :---: | :---: | :---: |
+| <img src="previews/thanos/waving.gif" width="150" alt="灭霸团子抱拳"> | <img src="previews/thanos/waiting.gif" width="150" alt="灭霸团子等你确认"> | <img src="previews/thanos/running.gif" width="150" alt="灭霸团子推掌"> |
+
 ## ⚡ 安装
 
 ### 1 · 下载并解压
 
-[下载 v1.2.0 ZIP](https://github.com/zgc37359-lang/taiji-tuanzi/releases/download/v1.2.0/taiji-tuanzi-v1.2.0.zip)，解压后是两个文件：`pet.json` 和 `spritesheet.webp`。
+[下载 v1.3.0 ZIP](https://github.com/zgc37359-lang/taiji-tuanzi/releases/download/v1.3.0/taiji-tuanzi-v1.3.0.zip)，解压后是两个文件：`pet.json` 和 `spritesheet.webp`。
 
 ### 2 · 放进宠物目录
 
@@ -107,19 +119,19 @@ Copy-Item pet.json, spritesheet.webp -Destination $petDir -Force
 macOS / Linux：
 
 ```bash
-curl -fsSL https://raw.githubusercontent.com/zgc37359-lang/taiji-tuanzi/v1.2.0/install.sh | TAIJI_TUANZI_REF=v1.2.0 sh
+curl -fsSL https://raw.githubusercontent.com/zgc37359-lang/taiji-tuanzi/v1.3.0/install.sh | TAIJI_TUANZI_REF=v1.3.0 sh
 ```
 
 Windows（PowerShell）：
 
 ```powershell
-$env:TAIJI_TUANZI_REF = "v1.2.0"; irm https://raw.githubusercontent.com/zgc37359-lang/taiji-tuanzi/v1.2.0/install.ps1 | iex
+$env:TAIJI_TUANZI_REF = "v1.3.0"; irm https://raw.githubusercontent.com/zgc37359-lang/taiji-tuanzi/v1.3.0/install.ps1 | iex
 ```
 
 想顺带装初版配色和 v1 兼容包（8×9 的 `1536 × 1872`，给仍按 v1 契约读取的运行器），再加一个环境变量：
 
 ```bash
-curl -fsSL https://raw.githubusercontent.com/zgc37359-lang/taiji-tuanzi/v1.2.0/install.sh | TAIJI_TUANZI_REF=v1.2.0 TAIJI_TUANZI_EDITIONS=1 sh
+curl -fsSL https://raw.githubusercontent.com/zgc37359-lang/taiji-tuanzi/v1.3.0/install.sh | TAIJI_TUANZI_REF=v1.3.0 TAIJI_TUANZI_EDITIONS=1 sh
 ```
 
 三份包分别落在 `~/.codex/pets/taiji-tuanzi/`、`taiji-tuanzi-classic/`、`taiji-tuanzi-v1/`。v1 包的 `pet.json` 不写 `spriteVersionNumber`（等同 `1`），图集不含 16 向视线。
@@ -129,14 +141,14 @@ curl -fsSL https://raw.githubusercontent.com/zgc37359-lang/taiji-tuanzi/v1.2.0/i
 醒狮与悟空同样是两文件包，用 `TAIJI_TUANZI_THEMES=1` 一次装齐：
 
 ```bash
-curl -fsSL https://raw.githubusercontent.com/zgc37359-lang/taiji-tuanzi/v1.2.0/install.sh | TAIJI_TUANZI_REF=v1.2.0 TAIJI_TUANZI_THEMES=1 sh
+curl -fsSL https://raw.githubusercontent.com/zgc37359-lang/taiji-tuanzi/v1.3.0/install.sh | TAIJI_TUANZI_REF=v1.3.0 TAIJI_TUANZI_THEMES=1 sh
 ```
 
 ```powershell
-$env:TAIJI_TUANZI_REF = "v1.2.0"; $env:TAIJI_TUANZI_THEMES = "1"; irm https://raw.githubusercontent.com/zgc37359-lang/taiji-tuanzi/v1.2.0/install.ps1 | iex
+$env:TAIJI_TUANZI_REF = "v1.3.0"; $env:TAIJI_TUANZI_THEMES = "1"; irm https://raw.githubusercontent.com/zgc37359-lang/taiji-tuanzi/v1.3.0/install.ps1 | iex
 ```
 
-也可以手动复制 [editions/lion/](editions/lion/) 或 [editions/wukong/](editions/wukong/) 里的两个文件到 `~/.codex/pets/taiji-tuanzi-lion/`、`~/.codex/pets/taiji-tuanzi-wukong/`。两个环境变量可以同时给，一次装全部五个包。
+也可以手动复制 [editions/lion/](editions/lion/)、[editions/wukong/](editions/wukong/)、[editions/buu/](editions/buu/) 或 [editions/thanos/](editions/thanos/) 里的两个文件到对应的 `~/.codex/pets/taiji-tuanzi-*/` 目录。两个环境变量可以同时给，一次装全部七个包。
 
 ## 🧬 图集规格
 
@@ -177,6 +189,8 @@ $env:TAIJI_TUANZI_REF = "v1.2.0"; $env:TAIJI_TUANZI_THEMES = "1"; irm https://ra
 | [editions/v1/](editions/v1/) | 8×9 / 1536×1872 的 v1 兼容包 |
 | [editions/lion/](editions/lion/) | 醒狮团子主题包 |
 | [editions/wukong/](editions/wukong/) | 孙悟空团子主题包 |
+| [editions/buu/](editions/buu/) | 胖布欧团子主题包 |
+| [editions/thanos/](editions/thanos/) | 灭霸团子主题包 |
 | [install.sh](install.sh) / [install.ps1](install.ps1) | 一行安装脚本，支持 `CODEX_HOME`、`TAIJI_TUANZI_REF` 与多版本 |
 | [scripts/validate-pet.cjs](scripts/validate-pet.cjs) | 校验清单字段与图集尺寸 |
 | [previews/](previews/) | README 用的动作 GIF 与视线总览 |
