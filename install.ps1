@@ -33,6 +33,7 @@ if ($env:TAIJI_TUANZI_THEMES -eq "1") {
   Install-Pack -Id "taiji-tuanzi-wukong" -Source "editions/wukong"
   Install-Pack -Id "taiji-tuanzi-buu" -Source "editions/buu"
   Install-Pack -Id "taiji-tuanzi-thanos" -Source "editions/thanos"
+  Install-Pack -Id "taiji-tuanzi-hulk" -Source "editions/hulk"
 }
 
 Write-Host ""
