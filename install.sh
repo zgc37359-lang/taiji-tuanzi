@@ -33,6 +33,7 @@ if [ "${TAIJI_TUANZI_THEMES:-0}" = "1" ]; then
   install_pack "taiji-tuanzi-buu" "editions/buu"
   install_pack "taiji-tuanzi-thanos" "editions/thanos"
   install_pack "taiji-tuanzi-hulk" "editions/hulk"
+  install_pack "taiji-tuanzi-naruto" "editions/naruto"
 fi
 
 printf '\n安装完成。重启 Codex，打开 设置 → Pets，刷新后选择「太极团子」。\n'

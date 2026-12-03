@@ -15,6 +15,7 @@ const PACKAGES = [
   path.join("editions", "buu"),
   path.join("editions", "thanos"),
   path.join("editions", "hulk"),
+  path.join("editions", "naruto"),
 ];
 
 const COLUMNS = 8;
